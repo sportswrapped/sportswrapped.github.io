@@ -1,0 +1,29 @@
+{
+  "apps": [
+    {
+      "id": "6788348852",
+      "name": "Time Sensei",
+      "tr": "Süreyi tam anında durdur. İç saatin ne kadar iyi?",
+      "en": "Stop the timer at the exact moment. How good is your inner clock?",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/85/5b/56855b85-6e99-8a94-d29b-463c2455be86/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.jpg"
+    },
+    {
+      "id": "6838513093",
+      "name": "Tenis Takvimim",
+      "tr": "Tenis maçların ve fikstürün tek takvimde.",
+      "en": "Your tennis matches and fixtures in one calendar.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/d8/0a/bed80abf-522c-0fd6-9384-e31fee4c35dd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.jpg",
+      "langs": [
+        "tr"
+      ]
+    },
+    {
+      "id": "6848400670",
+      "name": "Spor Yıl Özeti",
+      "tr": "Sağlık verinden yılının spor hikâyesi.",
+      "en": "Your year in sport, as a story.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/2b/30/ae2b304c-3fea-9b14-892b-d00446b11455/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.jpg",
+      "nameEn": "My Sport Year Recap"
+    }
+  ]
+}
